@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="1200" height="620" fill="#0F172A" rx="12"/>
+  <text x="600" y="32" text-anchor="middle" font-size="15" font-weight="700" fill="#F8FAFC">PharmAlign UI Interaction Workflows - All Four Paths</text>
+  <text x="600" y="50" text-anchor="middle" font-size="10" fill="#64748B">PharmAlign UI Design Master V2.0 - From system event to resolution</text>
+  <text x="150" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#22C55E">PATH 1: Passive</text>
+  <text x="450" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#F97316">PATH 2: Low/Medium Alert</text>
+  <text x="800" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#EF4444">PATH 3: Critical Block</text>
+  <text x="1080" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#60A5FA">PATH 4: Auto-Dismiss</text>
+  <line x1="300" y1="60" x2="300" y2="590" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="600" y1="60" x2="600" y2="590" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="950" y1="60" x2="950" y2="590" stroke="#1E293B" stroke-width="1.5"/>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#475569"/></marker></defs>
+  <rect x="40" y="90" width="220" height="36" rx="6" fill="#1E293B" stroke="#22C55E" stroke-width="1.5"/>
+  <text x="150" y="111" text-anchor="middle" font-size="9" fill="#94A3B8">PMS Observer polls</text>
+  <text x="150" y="123" text-anchor="middle" font-size="9" fill="#94A3B8">active window</text>
+  <line x1="150" y1="126" x2="150" y2="156" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="40" y="156" width="220" height="36" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="150" y="177" text-anchor="middle" font-size="9" fill="#94A3B8">No rule violations</text>
+  <text x="150" y="189" text-anchor="middle" font-size="9" fill="#94A3B8">detected</text>
+  <line x1="150" y1="192" x2="150" y2="222" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="40" y="222" width="220" height="36" rx="6" fill="#14532D" stroke="#22C55E" stroke-width="1.5"/>
+  <text x="150" y="243" text-anchor="middle" font-size="9" fill="#86EFAC">Tray: Green dot</text>
+  <text x="150" y="255" text-anchor="middle" font-size="9" fill="#86EFAC">No UI shown</text>
+  <line x1="150" y1="258" x2="150" y2="288" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="40" y="288" width="220" height="36" rx="6" fill="#14532D" stroke="#22C55E" stroke-width="1.5"/>
+  <text x="150" y="309" text-anchor="middle" font-size="9" fill="#86EFAC">System runs silently</text>
+  <text x="150" y="321" text-anchor="middle" font-size="9" fill="#86EFAC">All inputs enabled</text>
+  <rect x="330" y="90" width="230" height="36" rx="6" fill="#1E293B" stroke="#F97316" stroke-width="1.5"/>
+  <text x="445" y="111" text-anchor="middle" font-size="9" fill="#94A3B8">PPP Rule Engine:</text>
+  <text x="445" y="123" text-anchor="middle" font-size="9" fill="#94A3B8">Warning result issued</text>
+  <line x1="445" y1="126" x2="445" y2="156" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="330" y="156" width="230" height="36" rx="6" fill="#431407" stroke="#F97316" stroke-width="1.5"/>
+  <text x="445" y="177" text-anchor="middle" font-size="9" fill="#FED7AA">Alert Card added to</text>
+  <text x="445" y="189" text-anchor="middle" font-size="9" fill="#FED7AA">Command Center Hub</text>
+  <line x1="445" y1="192" x2="445" y2="222" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="330" y="222" width="230" height="36" rx="6" fill="#431407" stroke="#F97316" stroke-width="1.5"/>
+  <text x="445" y="243" text-anchor="middle" font-size="9" fill="#FED7AA">Tray dot: Orange</text>
+  <text x="445" y="255" text-anchor="middle" font-size="9" fill="#FED7AA">Tooltip: n Pending Alerts</text>
+  <line x1="445" y1="258" x2="445" y2="288" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="330" y="288" width="230" height="36" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+  <text x="445" y="309" text-anchor="middle" font-size="9" fill="#94A3B8">User clicks tray icon</text>
+  <text x="445" y="321" text-anchor="middle" font-size="9" fill="#94A3B8">Command Center slides in</text>
+  <line x1="445" y1="324" x2="445" y2="354" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="330" y="354" width="230" height="36" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+  <text x="445" y="375" text-anchor="middle" font-size="9" fill="#94A3B8">Hover card: Anchor</text>
+  <text x="445" y="387" text-anchor="middle" font-size="9" fill="#94A3B8">glow on PMS field (1.5s)</text>
+  <line x1="445" y1="390" x2="445" y2="420" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="330" y="420" width="230" height="36" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+  <text x="445" y="441" text-anchor="middle" font-size="9" fill="#94A3B8">Click Auto-Fix: Win32</text>
+  <text x="445" y="453" text-anchor="middle" font-size="9" fill="#94A3B8">macro corrects field</text>
+  <line x1="445" y1="456" x2="445" y2="486" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="330" y="486" width="230" height="36" rx="6" fill="#14532D" stroke="#22C55E" stroke-width="1.5"/>
+  <text x="445" y="507" text-anchor="middle" font-size="9" fill="#86EFAC">Card fades out. Tray:</text>
+  <text x="445" y="519" text-anchor="middle" font-size="9" fill="#86EFAC">Green if no more alerts</text>
+  <rect x="630" y="90" width="280" height="36" rx="6" fill="#1E293B" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="770" y="111" text-anchor="middle" font-size="9" fill="#94A3B8">PPP Rule Engine:</text>
+  <text x="770" y="123" text-anchor="middle" font-size="9" fill="#94A3B8">Block result issued</text>
+  <line x1="770" y1="126" x2="770" y2="156" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="630" y="156" width="280" height="36" rx="6" fill="#7F1D1D" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="770" y="177" text-anchor="middle" font-size="9" fill="#FCA5A5">pynput consumes Submit</text>
+  <text x="770" y="189" text-anchor="middle" font-size="9" fill="#FCA5A5">keystroke (Enter/F12)</text>
+  <line x1="770" y1="192" x2="770" y2="222" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="630" y="222" width="280" height="36" rx="6" fill="#7F1D1D" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="770" y="243" text-anchor="middle" font-size="9" fill="#FCA5A5">Blocking Overlay fires:</text>
+  <text x="770" y="255" text-anchor="middle" font-size="9" fill="#FCA5A5">Red wash + Banner</text>
+  <line x1="770" y1="258" x2="770" y2="288" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="630" y="288" width="280" height="36" rx="6" fill="#7F1D1D" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="770" y="309" text-anchor="middle" font-size="9" fill="#FCA5A5">Critical Anchor pulses</text>
+  <text x="770" y="321" text-anchor="middle" font-size="9" fill="#FCA5A5">on offending PMS field</text>
+  <line x1="770" y1="324" x2="770" y2="354" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="630" y="354" width="280" height="36" rx="6" fill="#1E293B" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="770" y="375" text-anchor="middle" font-size="9" fill="#FCA5A5">Command Center auto-opens</text>
+  <text x="770" y="387" text-anchor="middle" font-size="9" fill="#FCA5A5">violating card scrolled to top</text>
+  <line x1="770" y1="390" x2="770" y2="420" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="630" y="420" width="280" height="36" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+  <text x="770" y="441" text-anchor="middle" font-size="9" fill="#94A3B8">User corrects PMS data</text>
+  <text x="770" y="453" text-anchor="middle" font-size="9" fill="#94A3B8">(or clicks Auto-Fix)</text>
+  <line x1="770" y1="456" x2="770" y2="486" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="630" y="486" width="280" height="36" rx="6" fill="#14532D" stroke="#22C55E" stroke-width="1.5"/>
+  <text x="770" y="507" text-anchor="middle" font-size="9" fill="#86EFAC">Observer detects fix. Rule re-validates.</text>
+  <text x="770" y="519" text-anchor="middle" font-size="9" fill="#86EFAC">Overlay/Anchor fade. Submit re-enabled.</text>
+  <rect x="970" y="90" width="210" height="36" rx="6" fill="#1E293B" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="1075" y="111" text-anchor="middle" font-size="9" fill="#94A3B8">Pending alert exists</text>
+  <text x="1075" y="123" text-anchor="middle" font-size="9" fill="#94A3B8">Card in Command Center</text>
+  <line x1="1075" y1="126" x2="1075" y2="156" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="970" y="156" width="210" height="36" rx="6" fill="#1E293B" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="1075" y="177" text-anchor="middle" font-size="9" fill="#94A3B8">User types correction</text>
+  <text x="1075" y="189" text-anchor="middle" font-size="9" fill="#94A3B8">directly in PMS field</text>
+  <line x1="1075" y1="192" x2="1075" y2="222" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="970" y="222" width="210" height="36" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="1075" y="243" text-anchor="middle" font-size="9" fill="#60A5FA">Observer detects change</text>
+  <text x="1075" y="255" text-anchor="middle" font-size="9" fill="#60A5FA">within 200ms</text>
+  <line x1="1075" y1="258" x2="1075" y2="288" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="970" y="288" width="210" height="36" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="1075" y="309" text-anchor="middle" font-size="9" fill="#60A5FA">Rule Engine re-evaluates.</text>
+  <text x="1075" y="321" text-anchor="middle" font-size="9" fill="#60A5FA">Pass result issued.</text>
+  <line x1="1075" y1="324" x2="1075" y2="354" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="970" y="354" width="210" height="36" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="1075" y="375" text-anchor="middle" font-size="9" fill="#60A5FA">Card animates out (0.3s)</text>
+  <text x="1075" y="387" text-anchor="middle" font-size="9" fill="#60A5FA">Counter decrements</text>
+  <line x1="1075" y1="390" x2="1075" y2="420" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="970" y="420" width="210" height="36" rx="6" fill="#14532D" stroke="#22C55E" stroke-width="1.5"/>
+  <text x="1075" y="441" text-anchor="middle" font-size="9" fill="#86EFAC">No click required.</text>
+  <text x="1075" y="453" text-anchor="middle" font-size="9" fill="#86EFAC">Tray returns to Green</text>
+  <rect x="20" y="580" width="1160" height="30" rx="6" fill="#1E293B"/>
+  <text x="600" y="599" text-anchor="middle" font-size="10" fill="#475569">All alert state changes write to audit_log (timestamp, user, rule, action type)   |   Emergency bypass: Ctrl+Alt+F12 at any point terminates overlay and releases hooks</text>
+</svg>

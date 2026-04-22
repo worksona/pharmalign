@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" width="1100" height="680" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="1100" height="680" fill="#1E293B" rx="12"/>
+  <text x="550" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#F8FAFC">Component D: Blocking Overlay - Critical Rule Violation State</text>
+  <text x="550" y="48" text-anchor="middle" font-size="10" fill="#94A3B8">PharmAlign UI Design Master V2.0 - Keystroke intercepted, overlay active, Command Center auto-open</text>
+  <rect x="20" y="60" width="720" height="590" rx="8" fill="#D1D5DB" stroke="#9CA3AF" stroke-width="1"/>
+  <rect x="20" y="60" width="720" height="32" rx="0" fill="#374151"/>
+  <text x="30" y="80" font-size="11" fill="#9CA3AF">McKesson Propel - Rx Entry</text>
+  <circle cx="716" cy="76" r="7" fill="#EF4444"/>
+  <circle cx="698" cy="76" r="7" fill="#EAB308"/>
+  <circle cx="680" cy="76" r="7" fill="#22C55E"/>
+  <rect x="20" y="92" width="720" height="40" fill="#EF4444"/>
+  <text x="380" y="109" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">TRANSACTION BLOCKED - Missing DAW Code Documentation</text>
+  <text x="380" y="124" text-anchor="middle" font-size="10" fill="#FECACA">ODB audit clawback risk. Enter a valid DAW code before submitting. (Rule PPP-C-001)</text>
+  <rect x="20" y="132" width="720" height="518" fill="#EF4444" opacity="0.08"/>
+  <rect x="40" y="152" width="680" height="460" rx="4" fill="#F3F4F6" opacity="0.55"/>
+  <rect x="56" y="170" width="640" height="24" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
+  <text x="66" y="186" font-size="9" fill="#374151">Patient: Smith, John D.  DOB: 1952-03-14</text>
+  <rect x="56" y="206" width="300" height="24" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
+  <text x="66" y="222" font-size="9" fill="#374151">Drug: Lipitor 10mg - Atorvastatin (Brand)</text>
+  <rect x="370" y="206" width="140" height="24" rx="4" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="380" y="222" font-size="9" fill="#1E293B">DAW Code: ____</text>
+  <circle cx="506" cy="210" r="12" fill="#EF4444"/>
+  <circle cx="506" cy="210" r="18" fill="none" stroke="#EF4444" stroke-width="2" opacity="0.5"/>
+  <circle cx="506" cy="210" r="24" fill="none" stroke="#EF4444" stroke-width="1" opacity="0.25"/>
+  <text x="506" y="215" text-anchor="middle" font-size="9" font-weight="800" fill="#FFFFFF">1</text>
+  <rect x="56" y="244" width="120" height="24" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
+  <text x="66" y="260" font-size="9" fill="#374151">Qty: 90</text>
+  <rect x="56" y="280" width="120" height="24" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
+  <text x="66" y="296" font-size="9" fill="#374151">Days Supply: 90</text>
+  <rect x="580" y="555" width="120" height="36" rx="6" fill="#6B7280" opacity="0.5"/>
+  <text x="640" y="577" text-anchor="middle" font-size="11" fill="#D1D5DB" opacity="0.6">SUBMIT [F12]</text>
+  <text x="640" y="607" text-anchor="middle" font-size="9" fill="#EF4444">Keystroke consumed by pynput</text>
+  <rect x="755" y="60" width="325" height="590" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="755" y="60" width="56" height="590" rx="12" fill="#0F172A"/>
+  <circle cx="783" cy="130" r="18" fill="#2563EB"/>
+  <text x="783" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">!</text>
+  <circle cx="783" cy="190" r="18" fill="#1E293B"/>
+  <text x="783" y="196" text-anchor="middle" font-size="13" fill="#475569">+</text>
+  <circle cx="783" cy="250" r="18" fill="#1E293B"/>
+  <text x="783" y="256" text-anchor="middle" font-size="13" fill="#475569">=</text>
+  <rect x="818" y="70" width="252" height="52" rx="6" fill="#0F172A"/>
+  <text x="828" y="90" font-size="13" font-weight="800" fill="#F8FAFC">Active Alerts</text>
+  <rect x="962" y="76" width="26" height="20" rx="10" fill="#EF4444"/>
+  <text x="975" y="90" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="828" y="110" font-size="10" fill="#94A3B8">RX-00441 - SLA: 4:32 remaining</text>
+  <rect x="818" y="130" width="252" height="148" rx="6" fill="#1E293B" stroke="#EF4444" stroke-width="2"/>
+  <rect x="818" y="130" width="5" height="148" fill="#EF4444"/>
+  <rect x="830" y="140" width="70" height="14" rx="7" fill="#7F1D1D"/>
+  <text x="865" y="150" text-anchor="middle" font-size="8" font-weight="700" fill="#FCA5A5">CRITICAL BLOCK</text>
+  <text x="833" y="170" font-size="10" font-weight="700" fill="#F8FAFC">MISSING DAW CODE</text>
+  <text x="833" y="184" font-size="8" fill="#94A3B8">PPP-C-001 - Payer: ODB</text>
+  <rect x="830" y="194" width="234" height="34" rx="4" fill="#7F1D1D" opacity="0.5"/>
+  <text x="834" y="208" font-size="9" fill="#FCA5A5">Brand: Lipitor 10mg</text>
+  <text x="834" y="222" font-size="9" fill="#FCA5A5">DAW Code: NULL</text>
+  <rect x="830" y="242" width="234" height="28" rx="4" fill="none" stroke="#60A5FA" stroke-width="1"/>
+  <text x="947" y="260" text-anchor="middle" font-size="9" fill="#60A5FA">Enter DAW Code - Fix Now</text>
+  <rect x="818" y="292" width="252" height="52" rx="6" fill="#334155"/>
+  <text x="944" y="312" text-anchor="middle" font-size="9" fill="#94A3B8">Ctrl + Alt + F12</text>
+  <text x="944" y="326" text-anchor="middle" font-size="9" fill="#64748B">Emergency Bypass - releases all hooks</text>
+  <text x="280" y="660" text-anchor="middle" font-size="10" fill="#94A3B8">PMS: Red wash + red banner + pulsing anchor on DAW field + F12 consumed</text>
+  <text x="880" y="660" text-anchor="middle" font-size="10" fill="#94A3B8">Command Center: Auto-opened, violating card at top, bypass option shown</text>
+</svg>

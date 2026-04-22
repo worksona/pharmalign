@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="320" fill="#F1F5F9" rx="12"/>
+  <text x="480" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#1E293B">Component A: System Tray Resident — Visual States</text>
+  <text x="480" y="54" text-anchor="middle" font-size="11" fill="#64748B">PharmAlign UI Design Master V2.0 — Hover to see live tooltip</text>
+  <line x1="240" y1="70" x2="240" y2="290" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="480" y1="70" x2="480" y2="290" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="720" y1="70" x2="720" y2="290" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="120" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Active — Clear</text>
+  <rect x="82" y="100" width="76" height="76" rx="10" fill="#1E293B"/>
+  <text x="120" y="148" text-anchor="middle" font-size="24" font-weight="800" fill="#FFFFFF">PA</text>
+  <circle cx="153" cy="171" r="11" fill="#1E293B"/>
+  <circle cx="153" cy="171" r="8" fill="#22C55E"/>
+  <rect x="20" y="195" width="200" height="44" rx="6" fill="#1E293B"/>
+  <polygon points="120,195 112,183 128,183" fill="#1E293B"/>
+  <text x="120" y="213" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="600">PharmAlign: Ready</text>
+  <text x="120" y="228" text-anchor="middle" font-size="10" fill="#86EFAC">No Alerts</text>
+  <text x="120" y="260" text-anchor="middle" font-size="10" fill="#64748B">PMS detected. Zero pending alerts.</text>
+  <text x="360" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Active — Alerts Pending</text>
+  <rect x="322" y="100" width="76" height="76" rx="10" fill="#1E293B"/>
+  <text x="360" y="148" text-anchor="middle" font-size="24" font-weight="800" fill="#FFFFFF">PA</text>
+  <circle cx="393" cy="171" r="11" fill="#1E293B"/>
+  <circle cx="393" cy="171" r="8" fill="#F97316"/>
+  <circle cx="326" cy="104" r="10" fill="#EF4444"/>
+  <text x="326" y="108" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">3</text>
+  <rect x="255" y="195" width="210" height="54" rx="6" fill="#1E293B"/>
+  <polygon points="360,195 352,183 368,183" fill="#1E293B"/>
+  <text x="360" y="213" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="600">PharmAlign: 3 Pending Alerts</text>
+  <text x="360" y="228" text-anchor="middle" font-size="10" fill="#FED7AA">Click to Review</text>
+  <text x="360" y="241" text-anchor="middle" font-size="9" fill="#94A3B8">Count live from wip_state table</text>
+  <text x="360" y="260" text-anchor="middle" font-size="10" fill="#64748B">PMS detected.</text>
+  <text x="360" y="274" text-anchor="middle" font-size="10" fill="#F97316" font-weight="600">Low/medium alerts queued.</text>
+  <text x="600" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Standby</text>
+  <rect x="562" y="100" width="76" height="76" rx="10" fill="#475569"/>
+  <text x="600" y="148" text-anchor="middle" font-size="24" font-weight="800" fill="#FFFFFF">PA</text>
+  <circle cx="633" cy="171" r="11" fill="#475569"/>
+  <circle cx="633" cy="171" r="8" fill="#EAB308"/>
+  <rect x="495" y="195" width="210" height="44" rx="6" fill="#1E293B"/>
+  <polygon points="600,195 592,183 608,183" fill="#1E293B"/>
+  <text x="600" y="213" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="600">PharmAlign: Ready</text>
+  <text x="600" y="228" text-anchor="middle" font-size="10" fill="#FEF08A">Searching for PMS...</text>
+  <text x="600" y="260" text-anchor="middle" font-size="10" fill="#64748B">Running — no PMS window detected.</text>
+  <text x="840" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Error / Block Active</text>
+  <rect x="802" y="100" width="76" height="76" rx="10" fill="#7F1D1D"/>
+  <text x="840" y="148" text-anchor="middle" font-size="24" font-weight="800" fill="#FFFFFF">PA</text>
+  <circle cx="873" cy="171" r="14" fill="#7F1D1D" opacity="0.4"/>
+  <circle cx="873" cy="171" r="11" fill="#7F1D1D"/>
+  <circle cx="873" cy="171" r="8" fill="#EF4444"/>
+  <rect x="730" y="195" width="210" height="54" rx="6" fill="#7F1D1D"/>
+  <polygon points="840,195 832,183 848,183" fill="#7F1D1D"/>
+  <text x="840" y="213" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="600">PharmAlign: Critical Error</text>
+  <text x="840" y="228" text-anchor="middle" font-size="10" fill="#FCA5A5">DB lock / AI timeout / Watchdog</text>
+  <text x="840" y="260" text-anchor="middle" font-size="10" fill="#64748B">System fault or</text>
+  <text x="840" y="274" text-anchor="middle" font-size="10" fill="#EF4444" font-weight="600">high-severity block active.</text>
+  <rect x="20" y="296" width="920" height="18" rx="4" fill="#E2E8F0"/>
+  <text x="480" y="308" text-anchor="middle" font-size="10" fill="#475569">Dot colours: Green #22C55E (clear)  |  Orange #F97316 (alerts pending)  |  Yellow #EAB308 (standby)  |  Red #EF4444 (error/block)</text>
+</svg>

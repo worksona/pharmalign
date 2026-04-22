@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="500" fill="#F1F5F9" rx="12"/>
+  <text x="480" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#1E293B">Component C: Precision Anchors - Display Modes</text>
+  <text x="480" y="48" text-anchor="middle" font-size="10" fill="#64748B">PharmAlign UI Design Master V2.0 - Visual link between Action Card and PMS field</text>
+  <line x1="480" y1="60" x2="480" y2="460" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="240" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">MODE 1: Hover (Laser Pointer)</text>
+  <text x="720" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">MODE 2: Persistent (Focus-Aware)</text>
+  <text x="240" y="90" text-anchor="middle" font-size="9" fill="#64748B">Hover over Action Card triggers 1.5s pulsing glow</text>
+  <text x="720" y="90" text-anchor="middle" font-size="9" fill="#64748B">Solid 24px circle at TR corner while PMS in focus</text>
+  <rect x="40" y="100" width="400" height="340" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="60" y="126" font-size="10" font-weight="700" fill="#94A3B8">ACTION CARD (Command Center)</text>
+  <rect x="60" y="132" width="160" height="80" rx="6" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <rect x="60" y="132" width="4" height="80" fill="#EF4444"/>
+  <text x="72" y="152" font-size="10" font-weight="700" fill="#1E293B">MISSING DAW CODE</text>
+  <text x="72" y="168" font-size="9" fill="#64748B">Payer: ODB</text>
+  <rect x="72" y="178" width="134" height="26" rx="4" fill="none" stroke="#2563EB" stroke-width="1"/>
+  <text x="139" y="195" text-anchor="middle" font-size="9" fill="#2563EB">Fix - Enter DAW Code</text>
+  <text x="250" y="150" font-size="9" fill="#64748B">Hover cursor here...</text>
+  <line x1="220" y1="170" x2="260" y2="310" stroke="#EF4444" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.6"/>
+  <text x="60" y="280" font-size="10" font-weight="700" fill="#94A3B8">PMS FIELD</text>
+  <rect x="60" y="288" width="160" height="32" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="140" y="308" text-anchor="middle" font-size="10" fill="#94A3B8">DAW Code</text>
+  <circle cx="216" cy="292" r="18" fill="none" stroke="#EF4444" stroke-width="3" opacity="0.7"/>
+  <circle cx="216" cy="292" r="24" fill="none" stroke="#EF4444" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="216" cy="292" r="30" fill="none" stroke="#EF4444" stroke-width="1" opacity="0.2"/>
+  <text x="216" y="296" text-anchor="middle" font-size="9" font-weight="700" fill="#EF4444">1</text>
+  <text x="250" y="338" font-size="9" fill="#64748B">Pulsing ring - 1.5s</text>
+  <text x="250" y="352" font-size="9" fill="#64748B">then fades out</text>
+  <text x="250" y="366" font-size="9" fill="#64748B">No permanent anchor</text>
+  <text x="250" y="380" font-size="9" fill="#64748B">visible in this mode</text>
+  <rect x="520" y="100" width="400" height="340" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="540" y="120" width="340" height="220" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="560" y="142" font-size="10" font-weight="700" fill="#374151">Rx Entry - McKesson Propel</text>
+  <line x1="540" y1="150" x2="880" y2="150" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="556" y="162" width="120" height="24" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="566" y="178" font-size="9" fill="#374151">Patient Name</text>
+  <rect x="700" y="162" width="120" height="24" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="710" y="178" font-size="9" fill="#374151">DIN</text>
+  <rect x="556" y="200" width="120" height="24" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="566" y="216" font-size="9" fill="#374151">Drug Name</text>
+  <rect x="700" y="200" width="50" height="24" rx="4" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="725" y="216" text-anchor="middle" font-size="9" fill="#374151">DAW</text>
+  <circle cx="746" cy="204" r="12" fill="#EF4444"/>
+  <text x="746" y="209" text-anchor="middle" font-size="9" font-weight="800" fill="#FFFFFF">1</text>
+  <rect x="556" y="238" width="120" height="24" rx="4" fill="#FFF7ED" stroke="#F97316" stroke-width="1.5"/>
+  <text x="566" y="254" font-size="9" fill="#374151">Qty: 100</text>
+  <circle cx="672" cy="242" r="12" fill="#F97316"/>
+  <text x="672" y="247" text-anchor="middle" font-size="9" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="560" y="368" font-size="9" fill="#64748B">Anchor spec: 24px circle, Top-Right corner of field</text>
+  <text x="560" y="384" font-size="9" fill="#EF4444">Red #FF0000 = Critical Blocker</text>
+  <text x="560" y="400" font-size="9" fill="#F97316">Orange #FF8C00 = Warning (Non-Blocker)</text>
+  <text x="560" y="416" font-size="9" fill="#64748B">Opacity 0% when PMS window loses focus</text>
+  <text x="560" y="432" font-size="9" fill="#64748B">Fade out 0.3s ease-out on resolution</text>
+  <text x="240" y="468" text-anchor="middle" font-size="10" fill="#64748B">Mode 1: Transient hover glow - no permanent on-screen element</text>
+  <text x="720" y="468" text-anchor="middle" font-size="10" fill="#64748B">Mode 2: Solid persistent anchor while PMS window is in focus</text>
+</svg>

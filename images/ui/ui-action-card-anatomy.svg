@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="560" fill="#F1F5F9" rx="12"/>
+  <text x="480" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#1E293B">Component B: Action Card Anatomy - Active vs Inactive States</text>
+  <text x="480" y="48" text-anchor="middle" font-size="10" fill="#64748B">PharmAlign UI Design Master V2.0 - Zone 3 of Command Center</text>
+  <line x1="480" y1="60" x2="480" y2="510" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="240" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">STATE: ACTIVE (In-Focus PMS Window)</text>
+  <text x="720" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#64748B">STATE: INACTIVE (Background / Ghosted)</text>
+  <rect x="40" y="88" width="400" height="220" rx="8" fill="#FFFFFF" stroke="#EF4444" stroke-width="2"/>
+  <rect x="40" y="88" width="6" height="220" rx="4" fill="#EF4444"/>
+  <rect x="54" y="102" width="80" height="18" rx="9" fill="#FEF2F2"/>
+  <text x="94" y="114" text-anchor="middle" font-size="9" font-weight="700" fill="#EF4444">CRITICAL</text>
+  <circle cx="426" cy="110" r="14" fill="#EF4444"/>
+  <text x="426" y="115" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">1</text>
+  <rect x="54" y="126" width="32" height="32" rx="8" fill="#FEF2F2"/>
+  <text x="70" y="148" text-anchor="middle" font-size="16" fill="#EF4444">!</text>
+  <text x="96" y="142" font-size="13" font-weight="800" fill="#1E293B">MISSING DAW CODE</text>
+  <text x="96" y="156" font-size="9" fill="#64748B">Rule ID: PPP-C-001 - Payer: ODB / BlueCross</text>
+  <rect x="54" y="168" width="376" height="44" rx="6" fill="#FEF2F2"/>
+  <text x="64" y="184" font-size="10" font-weight="600" fill="#7F1D1D">Drug Selected:</text>
+  <text x="164" y="184" font-size="10" fill="#1E293B">Lipitor 10mg (Brand Name)</text>
+  <text x="64" y="202" font-size="10" font-weight="600" fill="#7F1D1D">DAW Code:</text>
+  <text x="164" y="202" font-size="10" fill="#EF4444" font-weight="700">NULL - Not entered</text>
+  <text x="54" y="228" font-size="10" fill="#374151">Brand drug submitted without DAW code.</text>
+  <text x="54" y="242" font-size="10" fill="#374151">ODB audit clawback likely. Transaction blocked.</text>
+  <rect x="54" y="278" width="376" height="36" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="242" y="300" text-anchor="middle" font-size="11" font-weight="600" fill="#2563EB">Enter DAW Code - Fix Now</text>
+  <rect x="520" y="88" width="400" height="220" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" opacity="0.6"/>
+  <rect x="520" y="88" width="6" height="220" rx="4" fill="#CBD5E1" opacity="0.6"/>
+  <rect x="534" y="102" width="80" height="18" rx="9" fill="#E2E8F0"/>
+  <text x="574" y="114" text-anchor="middle" font-size="9" font-weight="700" fill="#94A3B8">CRITICAL</text>
+  <circle cx="906" cy="110" r="14" fill="#CBD5E1"/>
+  <text x="906" y="115" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">1</text>
+  <rect x="534" y="126" width="32" height="32" rx="8" fill="#E2E8F0"/>
+  <text x="576" y="142" font-size="13" font-weight="800" fill="#94A3B8">MISSING DAW CODE</text>
+  <text x="576" y="156" font-size="9" fill="#CBD5E1">Rule ID: PPP-C-001 - Payer: ODB / BlueCross</text>
+  <rect x="534" y="168" width="376" height="44" rx="6" fill="#E2E8F0"/>
+  <text x="544" y="184" font-size="10" font-weight="600" fill="#94A3B8">Drug Selected:</text>
+  <text x="644" y="184" font-size="10" fill="#94A3B8">Lipitor 10mg (Brand Name)</text>
+  <text x="544" y="202" font-size="10" font-weight="600" fill="#94A3B8">DAW Code:</text>
+  <text x="644" y="202" font-size="10" fill="#CBD5E1" font-weight="700">NULL - Not entered</text>
+  <text x="534" y="228" font-size="10" fill="#94A3B8">Brand drug submitted without DAW code.</text>
+  <text x="534" y="242" font-size="10" fill="#94A3B8">ODB audit clawback likely. Transaction blocked.</text>
+  <rect x="534" y="278" width="376" height="36" rx="6" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.6"/>
+  <text x="722" y="300" text-anchor="middle" font-size="11" font-weight="600" fill="#94A3B8">Enter DAW Code - Fix Now</text>
+  <rect x="40" y="330" width="880" height="130" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="480" y="352" text-anchor="middle" font-size="11" font-weight="700" fill="#1E293B">State Comparison Table</text>
+  <line x1="40" y1="360" x2="920" y2="360" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="90" y="376" font-size="10" font-weight="700" fill="#64748B">Property</text>
+  <text x="330" y="376" font-size="10" font-weight="700" fill="#1E293B">Active (In-Focus)</text>
+  <text x="660" y="376" font-size="10" font-weight="700" fill="#64748B">Inactive (Ghosted 60%)</text>
+  <text x="90" y="396" font-size="10" fill="#374151">Background</text>
+  <text x="330" y="396" font-size="10" fill="#1E293B">#FFFFFF Pure White</text>
+  <text x="660" y="396" font-size="10" fill="#94A3B8">#F1F5F9 Soft Gray</text>
+  <text x="90" y="414" font-size="10" fill="#374151">Border</text>
+  <text x="330" y="414" font-size="10" fill="#1E293B">2px Solid Red #EF4444 or Orange #F97316</text>
+  <text x="660" y="414" font-size="10" fill="#94A3B8">1px Dotted #CBD5E1</text>
+  <text x="90" y="432" font-size="10" fill="#374151">Auto-Fix Button</text>
+  <text x="330" y="432" font-size="10" fill="#2563EB">Blue #2563EB - Ghost outline, solid on hover</text>
+  <text x="660" y="432" font-size="10" fill="#94A3B8">Gray #94A3B8 - Disabled</text>
+  <text x="90" y="450" font-size="10" fill="#374151">Opacity</text>
+  <text x="330" y="450" font-size="10" fill="#1E293B">100%</text>
+  <text x="660" y="450" font-size="10" fill="#94A3B8">60%</text>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 900" width="780" height="900" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="780" height="900" fill="#E2E8F0" rx="12"/>
+  <text x="390" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#1E293B">Component B: Command Center — Structural Layout</text>
+  <text x="390" y="48" text-anchor="middle" font-size="10" fill="#64748B">PharmAlign UI Design Master V2.0 — Slides in from right on invocation</text>
+  <rect x="60" y="64" width="660" height="820" rx="16" fill="rgba(241,245,249,0.85)" stroke="#94A3B8" stroke-width="1.5"/>
+  <rect x="60" y="64" width="660" height="820" rx="16" fill="url(#glass)"/>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect x="60" y="64" width="660" height="820" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)"/>
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="4" dy="4" stdDeviation="8" flood-color="#00000022"/>
+    </filter>
+  </defs>
+
+  <!-- Zone 1: Navigation Rail -->
+  <rect x="60" y="64" width="64" height="820" rx="12" fill="#1E293B"/>
+  <rect x="112" y="64" width="8" height="820" fill="#1E293B"/>
+  <text x="92" y="44" text-anchor="middle" font-size="9" font-weight="600" fill="#64748B">ZONE 1</text>
+  <text x="92" y="57" text-anchor="middle" font-size="9" fill="#94A3B8">Nav Rail</text>
+  <line x1="92" y1="62" x2="92" y2="64" stroke="#94A3B8" stroke-width="1"/>
+  <!-- Nav icons -->
+  <!-- Bell icon (Alert Hub - active) -->
+  <circle cx="92" cy="130" r="22" fill="#2563EB"/>
+  <text x="92" y="136" text-anchor="middle" font-size="16" fill="#FFFFFF">🔔</text>
+  <rect x="104" y="116" width="10" height="10" rx="5" fill="#EF4444"/>
+  <text x="109" y="124" text-anchor="middle" font-size="7" font-weight="800" fill="#FFFFFF">2</text>
+  <!-- Chat icon -->
+  <circle cx="92" cy="210" r="22" fill="#334155"/>
+  <text x="92" y="216" text-anchor="middle" font-size="16" fill="#94A3B8">💬</text>
+  <!-- Chart icon -->
+  <circle cx="92" cy="290" r="22" fill="#334155"/>
+  <text x="92" y="296" text-anchor="middle" font-size="16" fill="#94A3B8">📈</text>
+  <!-- Nav labels -->
+  <text x="92" y="162" text-anchor="middle" font-size="7" fill="#94A3B8">Alerts</text>
+  <text x="92" y="242" text-anchor="middle" font-size="7" fill="#64748B">Chatbot</text>
+  <text x="92" y="322" text-anchor="middle" font-size="7" fill="#64748B">Reports</text>
+  <!-- Zone label -->
+  <text x="92" y="860" text-anchor="middle" font-size="8" fill="#64748B">Zone 1</text>
+
+  <!-- Zone 2: Alert Hub Header -->
+  <rect x="128" y="64" width="592" height="820" rx="0" fill="none"/>
+  <text x="460" y="44" text-anchor="middle" font-size="9" font-weight="600" fill="#64748B">ZONE 2 — Alert Hub</text>
+  <text x="460" y="57" text-anchor="middle" font-size="9" fill="#94A3B8">Main Canvas</text>
+  <line x1="460" y1="62" x2="460" y2="64" stroke="#94A3B8" stroke-width="1"/>
+
+  <!-- Hub Header -->
+  <rect x="128" y="64" width="592" height="70" rx="0" fill="#F8FAFC" stroke-b="#E2E8F0"/>
+  <line x1="128" y1="134" x2="720" y2="134" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="148" y="92" font-size="18" font-weight="800" fill="#1E293B">Active Alerts</text>
+  <rect x="298" y="76" width="32" height="24" rx="12" fill="#EF4444"/>
+  <text x="314" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="148" y="114" font-size="11" fill="#64748B">Prescription #RX-00441 · SLA expires in:</text>
+  <rect x="530" y="99" width="120" height="26" rx="6" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="590" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="#EF4444">⏱  00:04:32</text>
+
+  <!-- Zone 3: Card 1 — CRITICAL -->
+  <text x="148" y="158" font-size="9" font-weight="700" fill="#EF4444" letter-spacing="1">CRITICAL — BLOCKER</text>
+  <rect x="128" y="164" width="592" height="180" fill="#FFFFFF" stroke="#EF4444" stroke-width="2"/>
+  <rect x="128" y="164" width="6" height="180" fill="#EF4444"/>
+  <!-- Card 1 content -->
+  <rect x="148" y="178" width="32" height="32" rx="8" fill="#FEF2F2"/>
+  <text x="164" y="200" text-anchor="middle" font-size="18">🛡️</text>
+  <text x="195" y="194" font-size="13" font-weight="800" fill="#1E293B">MISSING DAW CODE</text>
+  <text x="195" y="208" font-size="10" fill="#64748B">Rule ID: PPP-C-001 · Payer: ODB</text>
+  <!-- Data pairing -->
+  <rect x="148" y="220" width="568" height="40" rx="6" fill="#FEF2F2"/>
+  <text x="158" y="236" font-size="10" font-weight="600" fill="#7F1D1D">Selected Drug:</text>
+  <text x="258" y="236" font-size="10" fill="#1E293B">Lipitor 10mg (Brand Name)</text>
+  <text x="158" y="252" font-size="10" font-weight="600" fill="#7F1D1D">DAW Code:</text>
+  <text x="258" y="252" font-size="10" fill="#EF4444" font-weight="700">NULL — Not entered</text>
+  <!-- Instructional text -->
+  <text x="148" y="278" font-size="11" fill="#374151">Brand drug selected without DAW code. ODB audit clawback likely. Transaction blocked.</text>
+  <!-- Index + button -->
+  <circle cx="152" cy="322" r="14" fill="#EF4444"/>
+  <text x="152" y="327" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">1</text>
+  <rect x="500" y="308" width="204" height="34" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="602" y="329" text-anchor="middle" font-size="11" font-weight="600" fill="#2563EB">Enter DAW Code — Fix</text>
+
+  <!-- Zone 3: Card 2 — WARNING -->
+  <text x="148" y="366" font-size="9" font-weight="700" fill="#F97316" letter-spacing="1">WARNING — NON-BLOCKER</text>
+  <rect x="128" y="372" width="592" height="180" fill="#FFFFFF" stroke="#F97316" stroke-width="1.5"/>
+  <rect x="128" y="372" width="6" height="180" fill="#F97316"/>
+  <!-- Card 2 content -->
+  <rect x="148" y="386" width="32" height="32" rx="8" fill="#FFF7ED"/>
+  <text x="164" y="408" text-anchor="middle" font-size="18">⏱️</text>
+  <text x="195" y="402" font-size="13" font-weight="800" fill="#1E293B">QUANTITY MISMATCH</text>
+  <text x="195" y="416" font-size="10" fill="#64748B">Rule ID: PPP-C-004 · Payer: BlueCross</text>
+  <!-- Data pairing -->
+  <rect x="148" y="428" width="568" height="40" rx="6" fill="#FFF7ED"/>
+  <text x="158" y="444" font-size="10" font-weight="600" fill="#92400E">Calculated Quantity:</text>
+  <text x="278" y="444" font-size="10" fill="#1E293B">45 days (per titration schedule)</text>
+  <text x="158" y="460" font-size="10" font-weight="600" fill="#92400E">Entered Quantity:</text>
+  <text x="278" y="460" font-size="10" fill="#F97316" font-weight="700">100 — Exceeds schedule</text>
+  <!-- Instructional text -->
+  <text x="148" y="486" font-size="11" fill="#374151">The entered quantity (100) exceeds the titration schedule maximum (45). Review before submitting.</text>
+  <!-- index + button -->
+  <circle cx="152" cy="530" r="14" fill="#F97316"/>
+  <text x="152" y="535" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">2</text>
+  <rect x="500" y="516" width="204" height="34" rx="6" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="602" y="537" text-anchor="middle" font-size="11" font-weight="600" fill="#2563EB">Fix Qty to 45 — Auto</text>
+
+  <!-- Auto-dismiss note -->
+  <rect x="128" y="566" width="592" height="36" rx="0" fill="#F1F5F9"/>
+  <text x="424" y="580" text-anchor="middle" font-size="10" fill="#64748B">✦  Cards auto-dismiss when PMS Observer detects the field corrected — no click required</text>
+  <text x="424" y="594" text-anchor="middle" font-size="10" fill="#94A3B8">Observer detects changes within 200ms · Alert Hub counter decrements automatically</text>
+
+  <!-- Zone labels at bottom -->
+  <text x="424" y="860" text-anchor="middle" font-size="8" fill="#64748B">Zone 2 — Alert Hub (Main Canvas)  ·  Zone 3 — Action Cards</text>
+
+  <!-- Dimension annotations -->
+  <line x1="60" y1="896" x2="124" y2="896" stroke="#94A3B8" stroke-width="1"/>
+  <line x1="124" y1="896" x2="720" y2="896" stroke="#94A3B8" stroke-width="1"/>
+  <text x="92" y="877" text-anchor="middle" font-size="8" fill="#94A3B8">64px</text>
+  <text x="424" y="877" text-anchor="middle" font-size="8" fill="#94A3B8">Nav Rail (Zone 1)</text>
+  <text x="590" y="877" text-anchor="middle" font-size="8" fill="#94A3B8">Main Canvas + Cards (Zones 2 &amp; 3)</text>
+</svg>
